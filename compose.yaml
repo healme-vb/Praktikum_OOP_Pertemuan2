@@ -1,0 +1,12 @@
+services:
+  app:
+    image: golang:1.27-alpine
+    working_dir: /app
+    volumes:
+      - .:/app
+      - gomod:/go/pkg/mod
+      - gobuild:/root/.cache/go-build
+
+volumes:
+  gomod:
+  gobuild:
